@@ -1,0 +1,39 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / 前端构建与依赖（本项目运行时零依赖，仅作兜底）
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.tsbuildinfo
+
+# 通用编译产物 / 归档 / 本地测试输出
+bin/
+*.o
+*.pyc
+*.log
+.playwright/
+test-results/
+*.zip
+*.tar.gz
+*.tgz
+
+# 本地环境变量与密钥
+.env
+.env.*

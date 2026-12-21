@@ -1,0 +1,57 @@
+name: Bug 反馈
+description: 报告导入、校时、修复、导出或界面上的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量附上能复现问题的最小字幕片段，并先移除其中不想公开的内容。
+        如果问题涉及隐私或安全，请不要发公开 Issue，改看仓库里的 `SECURITY.md`。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 简单描述实际结果，以及它和你的预期有什么不同。
+      placeholder: 例如：导入 GB18030 的 ASS 后预览乱码，但切换成 GB18030 重新转换正常。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 按顺序写出你点了哪里、拖入了什么文件。
+      placeholder: |
+        1. 打开 index.html
+        2. 导入 xxx.ass
+        3. 点击「转换并导入 SRT」
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 最小字幕片段（可选）
+      description: 只保留能复现问题的最少几行，或说明使用的示例文件 / 编码。
+      render: text
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器与系统
+      placeholder: 例如：Chrome 131 / Windows 11，或 Safari / iOS 18
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: 控制台报错（可选）
+      description: 按 F12 打开开发者工具，查看 Console 里是否有红色报错。
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已经搜索过已有 Issue，没有找到相同问题。
+          required: true
+        - label: 我附带的字幕片段不含不想公开的内容。
+          required: true

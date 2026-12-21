@@ -1,0 +1,23 @@
+{
+  "name": "subtitle-bench",
+  "version": "1.3.0",
+  "private": true,
+  "description": "字幕校时台 — 单文件、零依赖、完全离线的 SRT 字幕时间轴校准工具",
+  "license": "MIT",
+  "keywords": [
+    "srt",
+    "subtitles",
+    "subtitle-timing",
+    "offline",
+    "single-file",
+    "vanilla-js"
+  ],
+  "scripts": {
+    "test": "node --test tests/core.test.mjs",
+    "serve": "python3 -m http.server 8080",
+    "test:e2e": "python3 tests/e2e.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
